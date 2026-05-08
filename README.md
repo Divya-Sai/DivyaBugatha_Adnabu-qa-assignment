@@ -65,3 +65,22 @@ If the test passes successfully:
 
 Product added to cart successfully
 1 passed
+
+Output:
+ DivyaBugatha_AdNabu_QA_Assignment % python3 -m pytest -s tests/testSearchAndAddToCart.py
+================================================================= test session starts =================================================================
+platform darwin -- Python 3.9.6, pytest-8.4.2, pluggy-1.6.0
+rootdir: /Users/sairoshita/Documents/DivyaBugatha_AdNabu_QA_Assignment
+collected 1 item                                                                                                                                      
+
+tests/testSearchAndAddToCart.py Product added to cart successfully
+.
+
+================================================================== warnings summary ===================================================================
+../../Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35
+  /Users/sairoshita/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+============================================================ 1 passed, 1 warning in 7.59s =============================================================
+sairoshita@Sais-MacBook-Air DivyaBugatha_AdNabu_QA_Assignment % 
